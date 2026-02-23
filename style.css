@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(57, 158, 57);
+    color: rgb(240, 248, 255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background-image: url("assets/imagens/5.jpg");
+    background-size: cover;
+}
+
+img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50px;
+}
